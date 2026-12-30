@@ -96,7 +96,7 @@ does not work. Disagreement about priority does not work.
 
 Write one short comment for all rebuttals. Each response goes into the
 next review prompt, so every word costs tokens. Write one line for each
-finding, in ASD-STE100 Simplified Technical English:
+finding:
 
 ```
 P1 Short title: wrong, <guard or contract> at `path:line`.

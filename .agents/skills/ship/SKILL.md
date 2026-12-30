@@ -29,8 +29,7 @@ a force-push, or a bypass.
 A local review is less expensive than a NorbiAI round. Find the problems
 before the push.
 
-1. Commit the finished work. Write the message in ASD-STE100 Simplified
-   Technical English. Leave unrelated changes out of the commit.
+1. Commit the finished work. Leave unrelated changes out of the commit.
 2. Review `origin/main...HEAD` for correctness, data loss, the
    non-negotiable rules in `AGENTS.md`, and reuse. Use the `code-review`
    skill when it is available, or a review subagent with the diff range.

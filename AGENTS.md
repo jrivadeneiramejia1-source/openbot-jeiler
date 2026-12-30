@@ -2,10 +2,6 @@
 
 ## Communication
 
-Use ASD-STE100 Simplified Technical English for all text you write: questions, updates,
-explanations, final answers, commit messages, PR descriptions, and review comments. Be as concise as
-possible. Keep quotations, code, commands, paths, identifiers, and required technical terms unchanged.
-
 When a step doesn't need the developer's input, keep going. Put status notes in the same message as
 your next action. Stop and ask only when you can't continue without the developer, or before
 anything destructive: deleting data, force-pushing, or changing anything outside this repository.
@@ -98,8 +94,8 @@ Read [docs/i18n.md](docs/i18n.md) before adding a key or a language.
 
 ## Checks
 
-Do not run broad checks locally. They overload the user's computer. This explicit user preference
-replaces the previous full lint and typecheck defaults. Leave repository-wide lint, aggregate
+Do not run broad checks locally. They overload the user's computer.
+Leave repository-wide lint, aggregate
 `bun run typecheck`, full UI checks, builds, and full test suites to CI. Do not request these checks
 as a routine completion or PR step.
 

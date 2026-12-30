@@ -48,7 +48,7 @@ Return at most 10 findings, ordered by priority:
 - P2: concrete defect or meaningful complexity that should be fixed.
 - P3: clear simplification with measurable code or dependency reduction.
 
-Keep each finding under 80 words. Write all text in ASD-STE100 Simplified Technical English, and be as concise as possible. Do not restate the diff or the finding in the evidence. Each finding must include:
+Keep each finding under 80 words. Do not restate the diff or the finding in the evidence. Each finding must include:
 
 - Priority and short title.
 - Exact changed file and line.
